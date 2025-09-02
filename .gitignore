@@ -1,0 +1,6 @@
+.env
+*.env
+project/__pycache__/
+project/chroma_db/
+project/db
+venv/
